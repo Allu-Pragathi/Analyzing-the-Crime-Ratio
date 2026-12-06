@@ -1,58 +1,62 @@
 # My First Data Analysis Project: Crimes Against Women in India
 
-This was my first beginner-level data analysis project. I used a single CSV dataset to practice the basic steps of exploring, summarizing, and visualizing data with Python.
+This was my first beginner-level data analysis project. I used one CSV file to practice the basic steps of exploring, summarizing, and visualizing data with Python.
 
-The dataset covers recorded cases across Indian states from 2001 to 2021. This project is a learning exercise in exploratory data analysis (EDA), not a complete study of crime prevalence, causes, or policy outcomes.
+The dataset covers recorded cases across Indian states and union territories from 2001 to 2021. This is a learning exercise in exploratory data analysis (EDA), not a complete study of crime prevalence, causes, or policy outcomes.
+
+## Start here
+
+Open [crime_data_analysis_first_project.ipynb](crime_data_analysis_first_project.ipynb) for the clean, beginner-friendly walkthrough. It covers loading the CSV, checking its structure, standardizing state labels, reviewing missing values, summarizing counts, and creating a few charts.
 
 ## Questions I explored
 
-- How do recorded case counts change across years?
+- How do recorded category counts change across years?
 - How do the recorded crime categories compare?
-- Which states have the highest recorded counts in selected categories?
-- How do the category counts move together in the dataset?
+- Which states or union territories have the largest recorded counts?
+- What basic patterns are visible in the charts?
 
-## My analysis workflow
+## Analysis workflow
 
-1. Loaded the CSV into a pandas DataFrame.
-2. Inspected the columns, data types, summary statistics, and missing values.
-3. Removed an index column that was not part of the analysis.
-4. Grouped records by year and state to summarize counts.
-5. Created charts to compare trends and categories.
-6. Used a correlation matrix as a basic exploratory check.
-7. Collected the analysis and visuals in a Jupyter notebook and report.
+1. Load the CSV into a pandas DataFrame.
+2. Inspect columns, data types, summary statistics, and missing values.
+3. Remove the unused index column and standardize state/region labels.
+4. Group records by year and state to summarize counts.
+5. Create charts to compare trends and categories.
+6. Write down observations and limitations.
 
 ## Tools
 
 - Python
-- pandas and NumPy
+- pandas
 - Matplotlib and Seaborn
-- Plotly
 - Jupyter Notebook
 
 ## Files
 
-- `CrimesOnWomenData.csv` — the dataset used in the notebook.
-- `Crimes On Women-checkpoint.ipynb` — the exploratory analysis.
-- `Crimes Report.pdf` — the project report.
+- `crime_data_analysis_first_project.ipynb` — the clean beginner walkthrough and recommended starting point.
+- `CrimesOnWomenData.csv` — the included dataset.
+- `Crimes On Women-checkpoint.ipynb` — the original exploratory notebook, preserved for reference.
+- `Crimes Report.pdf` — the earlier report created with the original analysis.
 
 ## What I learned
 
-This project helped me practice reading a dataset, checking its structure and missing values, using `groupby` summaries, creating visualizations, and writing down observations. It was an early step in my learning journey, and it gave me a foundation to build more careful analytics projects.
+This project helped me practice reading a dataset, checking its structure and missing values, standardizing labels, using `groupby` summaries, creating visualizations, and writing down observations. It was an early step in my learning journey and a foundation for more careful analytics projects.
 
 ## Important limitations
 
 - The analysis uses one included CSV file; it does not combine multiple data sources.
-- The values are recorded case counts, not population-adjusted crime rates. Larger counts alone do not establish that a state is less safe.
-- Differences in reporting, population, and data collection can affect comparisons.
-- Correlation between columns does not show that one factor caused another.
-- The charts are descriptive and should not be treated as forecasts or policy recommendations.
+- The values are recorded case counts, not population-adjusted crime rates. Larger counts alone do not establish that a state or union territory is less safe.
+- Differences in population, reporting, and data collection can affect comparisons.
+- The sum across categories may not represent unique incidents if category definitions overlap.
+- Correlation and visual patterns do not establish cause and effect.
+- The charts are descriptive, not forecasts or policy recommendations.
 
 ## Run the notebook
 
-Install the libraries if needed:
+Install the required libraries if needed:
 
 ```bash
-python -m pip install pandas numpy matplotlib seaborn plotly jupyter
+python -m pip install pandas matplotlib seaborn jupyter
 ```
 
-Then open `Crimes On Women-checkpoint.ipynb` in Jupyter Notebook or JupyterLab from the project folder.
+Open `crime_data_analysis_first_project.ipynb` in Jupyter Notebook or JupyterLab from the project folder. Keep `CrimesOnWomenData.csv` beside the notebook.
